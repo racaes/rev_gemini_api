@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.env
+.DS_Store
+*.log
+/.idea/
+# /.vscode/
+.gemini_cookies/
+*.egg-info/
